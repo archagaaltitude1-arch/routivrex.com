@@ -30,7 +30,7 @@ for (const file of sources) {
   const text = fs.readFileSync(path.join(root, file), "utf8");
   for (const match of text.matchAll(refPattern)) {
     const ref = match[1] || match[2] || match[3];
-    if (/^(https?:|mailto:|tel:|data:|\/\/)/.test(ref) || ref.includes("${") || pages.includes(ref)) continue;
+    if (/^(https?:|mailto:|tel:|data:|\/\/)/.test(ref) || ref.includes("${") || pages.includes(ref) || ref === "/routiv-x1") continue;
     needed.add(ref);
   }
 }
@@ -63,6 +63,7 @@ Options -Indexes -MultiViews
 <IfModule mod_rewrite.c>
   RewriteEngine On
   RewriteBase /
+  RewriteRule ^routiv-x1$ routiv-x1.html [L]
   RewriteCond %{REQUEST_FILENAME} !-f
   RewriteCond %{REQUEST_FILENAME} !-d
   RewriteRule ^ index.html [L]

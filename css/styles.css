@@ -256,6 +256,7 @@ html { scroll-padding-top: 74px; }
   color: rgba(255, 255, 255, 0.72);
   font-size: 16px;
 }
+.hero-actions { margin-top: 26px; }
 
 .hero-visual { position: relative; min-height: 420px; }
 .session-card {
@@ -1491,6 +1492,23 @@ html { scroll-padding-top: 74px; }
 .x1-specs dl div { display: grid; grid-template-columns: 160px 1fr; gap: 16px; padding: 12px 0; border-bottom: 1px solid var(--line); font-size: 14.5px; }
 .x1-specs dt { color: var(--soft); font-weight: 600; }
 .x1-specs dd { margin: 0; font-weight: 600; }
+
+.x1-roadmap { background: var(--navy); color: white; }
+.x1-roadmap .eyebrow { color: var(--accent); }
+.x1-roadmap .sub { color: rgba(255, 255, 255, 0.68); }
+.x1-roadmap-grid { margin-top: 36px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+.x1-roadmap-card { min-height: 230px; padding: 26px; border: 1px solid rgba(255, 255, 255, 0.14); border-radius: 22px; background: rgba(255, 255, 255, 0.055); }
+.x1-roadmap-current { border-color: rgba(56, 189, 248, 0.5); background: rgba(56, 189, 248, 0.09); }
+.x1-roadmap-label { display: inline-flex; padding: 5px 10px; border-radius: 999px; background: rgba(255, 255, 255, 0.1); color: rgba(255, 255, 255, 0.78); font-size: 11px; font-weight: 750; letter-spacing: 0.06em; text-transform: uppercase; }
+.x1-roadmap-current .x1-roadmap-label { background: var(--accent); color: var(--navy); }
+.x1-roadmap-card h3 { margin-top: 18px; color: white; font-size: 21px; letter-spacing: -0.03em; }
+.x1-roadmap-card p { margin-top: 10px; color: rgba(255, 255, 255, 0.7); font-size: 14.5px; }
+.x1-roadmap-note { margin: 18px auto 0; max-width: 820px; color: rgba(255, 255, 255, 0.52); font-size: 12.5px; text-align: center; }
+
+@media (max-width: 1100px) {
+  .x1-roadmap-grid { grid-template-columns: 1fr; }
+  .x1-roadmap-card { min-height: 0; }
+}
 
 @media (max-width: 1100px) {
   .x1-features { grid-template-columns: 1fr 1fr; }
