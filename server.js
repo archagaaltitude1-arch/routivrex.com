@@ -30,6 +30,7 @@ function handle(req, res) {
     res.end("Bad request");
     return;
   }
+  if (pathname === "/routiv-x1") pathname = "/routiv-x1.html";
   if (pathname.endsWith("/")) pathname += "index.html";
   const relative = pathname.replace(/^[/\\]+/, "");
   const file = path.resolve(root, relative);
